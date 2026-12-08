@@ -1,6 +1,8 @@
 # Relatório de Avaliação Simulada de Vulnerabilidades (FTP, DVWA e SMB)
 
-Projeto prático desenvolvido para curso da **DIO (Digital Innovation One)**. Consiste em um estudo de caso acadêmico com **dados inteiramente fictícios e não funcionais**, focado na estruturação técnica de relatórios de segurança, classificação de severidade e recomendações defensivas, aliado à automação em Python para geração do documento em PDF.
+Projeto prático desenvolvido para curso da **DIO (Digital Innovation One)**. Consiste em um estudo de caso acadêmico com **dados inteiramente fictícios e não funcionais**, focado na estruturação técnica de relatórios de segurança, classificação de severidade, análise de limitações e recomendações defensivas.
+
+**[Acessar o Relatório Completo (PDF)](docs/Relat%C3%B3rio%20de%20Simula%C3%A7%C3%A3o.pdf)**
 
 > **Aviso de Ética e Escopo:** Todo o conteúdo deste repositório é estritamente educacional. Os endereços IP pertencem ao bloco `192.0.2.0/24` (RFC 5737 — reservado para documentação). Não há comandos de exploração, automação de login, enumeração de usuários ou credenciais reais.
 
@@ -48,46 +50,10 @@ Projeto prático desenvolvido para curso da **DIO (Digital Innovation One)**. Co
 
 ```text
 relatorio-seguranca-simulado/
-├── gerar_relatorio.py               # Script Python (ReportLab) para gerar o PDF
-├── relatorio.html                   # Versão HTML estilizada para exportação em A4
-├── relatorio_academico_simulado.pdf # PDF final gerado
-└── README.md
+├── docs/
+│   └── Relatório de Simulação.pdf   # Relatório acadêmico completo
+└── readme.md
 ```
-
----
-
-## Como Gerar o PDF
-
-### Opção 1: Python (ReportLab)
-
-**Pré-requisito:** Python 3.8 ou superior.
-
-```bash
-# Clone o repositório
-git clone [https://github.com/](https://github.com/)<seu-usuario>/relatorio-seguranca-simulado.git
-cd relatorio-seguranca-simulado
-
-# Instale a dependência
-pip install reportlab
-
-# Execute o gerador
-python gerar_relatorio.py
-```
-
-O arquivo `relatorio_academico_simulado.pdf` será gerado na raiz do projeto.
-
-### Opção 2: Navegador (HTML)
-
-1. Abra `relatorio.html` no navegador.
-2. Pressione `Ctrl + P` e selecione **Salvar como PDF** (layout configurado para folha A4).
-
----
-
-## Tecnologias Utilizadas
-
-* **Python 3** e **ReportLab** — Geração programática do relatório em PDF
-* **HTML5 / CSS3** — Alternativa pronta para impressão em A4
-* **Markdown** — Documentação do projeto
 
 ---
 
